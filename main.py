@@ -1,5 +1,6 @@
-import telebot
 import os
+os.system("pip install pyTelegramBotAPI")
+import telebot
 
 TOKEN = os.getenv('TOKEN') 
 bot = telebot.TeleBot(TOKEN)
